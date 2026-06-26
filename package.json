@@ -23,6 +23,8 @@
     "@unocss/preset-icons": "^66.7.2",
     "@unocss/preset-web-fonts": "^66.7.3",
     "@unocss/preset-wind4": "^66.7.2",
+    "prettier": "^3.8.4",
+    "prettier-plugin-astro": "^0.14.1",
     "unocss": "^66.7.2"
   }
 }
